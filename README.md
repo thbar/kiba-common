@@ -15,7 +15,7 @@ Then see below for each module usage & require clause.
 
 ## Supported Ruby versions
 
-`kiba-common` currently supports Ruby 3.2+, JRuby 10+ and TruffleRuby. See [test matrix](https://github.com/thbar/kiba-common/actions).
+`kiba-common` currently supports Ruby 3.3+, JRuby 10+ and TruffleRuby. See [test matrix](https://github.com/thbar/kiba-common/actions).
 
 
 ## Available components

@@ -22,6 +22,6 @@ class TestEnumerableSource < Minitest::Test
   end
 
   def test_source_as_callable
-    assert_enumerable_source(input: -> { (1..10) }, expected_output: (2..20).step(2).to_a)
+    assert_enumerable_source(input: -> { 1..10 }, expected_output: (2..20).step(2).to_a)
   end
 end
